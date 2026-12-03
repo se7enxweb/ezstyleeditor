@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>eZ Style Editor LS</name>
-        <version>//autogentag//</version>
+        <version>1.3.1</version>
+        <status>deprecated</status>
         <copyright>Copyright (C) eZ Systems AS. All rights reserved.</copyright>
         <license>//EZP_LICENSE//</license>
         <info_url>https://github.com/ezsystems/ezstyleeditor</info_url>
